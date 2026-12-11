@@ -1,0 +1,60 @@
+* { box-sizing: border-box; }
+
+body {
+  width: 360px;
+  margin: 0;
+  background: #f7f8f5;
+  color: #18332d;
+  font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+main { padding: 22px; }
+.header { display: flex; align-items: center; gap: 11px; margin-bottom: 24px; }
+.brand-mark { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 13px; color: #e5f6a8; background: #1b493e; }
+.brand-mark svg { width: 25px; height: 25px; }
+.brand { min-width: 0; }
+.eyebrow, .section-label, .version { font-size: 9px; font-weight: 800; letter-spacing: .12em; }
+.eyebrow { color: #80918a; }
+h1 { margin: 1px 0 0; font-size: 17px; line-height: 1.1; letter-spacing: -.045em; }
+h1 span { color: #93b754; }
+
+.intro { position: relative; overflow: hidden; padding: 20px; border-radius: 16px; background: #e8f1e6; }
+.intro::after { content: ""; position: absolute; width: 145px; height: 145px; right: -65px; top: 8px; border: 1px solid rgba(51, 99, 75, .13); border-radius: 50%; box-shadow: 0 0 0 20px rgba(51, 99, 75, .035), 0 0 0 40px rgba(51, 99, 75, .035); pointer-events: none; }
+.intro-top { display: flex; justify-content: space-between; align-items: center; color: #668378; }
+.version { position: relative; z-index: 1; color: #789287; }
+h2 { position: relative; z-index: 1; margin: 17px 0 7px; font-size: 26px; line-height: 1.08; letter-spacing: -.055em; }
+h2 em { color: #5b826a; font-style: normal; }
+.intro p { position: relative; z-index: 1; max-width: 235px; margin: 0; color: #61786d; font-size: 12px; line-height: 1.5; }
+.status-wrap { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 7px; margin-top: 18px; padding: 6px 9px; border: 1px solid rgba(70, 103, 81, .1); border-radius: 6px; background: rgba(255, 255, 255, .65); color: #697c70; font-size: 11px; font-weight: 650; }
+.status-dot { width: 7px; height: 7px; flex: none; border-radius: 50%; background: #a6b2a8; }
+.status-wrap:has(#status.active) { color: #176246; }
+.status-wrap:has(#status.active) .status-dot { background: #29a270; box-shadow: 0 0 0 3px #d5eddf; }
+
+.controls { margin-top: 23px; }
+.controls-heading { display: flex; align-items: center; gap: 11px; margin-bottom: 11px; color: #899990; }
+.heading-line { height: 1px; flex: 1; background: #e4eae4; }
+button { font: inherit; cursor: pointer; }
+.mode { display: flex; align-items: center; gap: 12px; width: 100%; margin-bottom: 8px; padding: 12px; border: 1px solid #e4ebe4; border-radius: 12px; background: #fff; color: #203a31; text-align: left; transition: border-color .15s, background .15s, box-shadow .15s; }
+.mode:hover { border-color: #a9c4ad; box-shadow: 0 3px 12px rgba(31, 71, 49, .05); }
+.mode.selected { border-color: #6a9f78; background: #f5faf4; box-shadow: 0 0 0 1px #6a9f78; }
+.mode-icon { display: grid; place-items: center; width: 39px; height: 39px; flex: none; border-radius: 10px; }
+.mode-icon svg { width: 22px; height: 22px; }
+.smart-icon { color: #648c4f; background: #edf4e4; }
+.free-icon { color: #638779; background: #eaf2ee; }
+.mode-copy { display: grid; flex: 1; gap: 3px; min-width: 0; }
+.mode-copy strong { font-size: 12px; font-weight: 750; }
+.mode-copy > span { color: #84938a; font-size: 11px; }
+.mode-indicator { width: 16px; height: 16px; flex: none; border: 1.5px solid #d7e1d9; border-radius: 50%; }
+.mode.selected .mode-indicator { border: 5px solid #4c8763; background: white; }
+.off { width: 100%; margin-top: 4px; padding: 10px; border: 0; border-radius: 9px; background: transparent; color: #788b7e; font-size: 12px; font-weight: 650; }
+.off span { margin-right: 4px; font-size: 16px; vertical-align: -1px; }
+.off:hover, .off.selected { background: #e9eeea; color: #365a47; }
+button:focus-visible { outline: 3px solid #88ae75; outline-offset: 2px; }
+button:disabled { cursor: not-allowed; opacity: .5; }
+#error { margin: 0; color: #a33333; font-size: 12px; }
+#error:not(:empty) { margin-top: 10px; padding: 10px; border-radius: 8px; background: #fff0ee; }
+footer { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 18px; color: #9aa99d; font-size: 10px; }
+.footer-icon { display: grid; place-items: center; width: 13px; height: 13px; border: 1px solid currentColor; border-radius: 50%; font-size: 9px; font-weight: 700; }
+
+@media (prefers-reduced-motion: reduce) { .mode { transition: none; } }

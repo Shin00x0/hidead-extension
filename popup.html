@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="popup.css">
+  <title>Espacio limpio</title>
+</head>
+<body>
+  <main>
+    <header class="header">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M5 7.5h8M5 12h5M5 16.5h8M16.5 4.5v5m-2.5-2.5h5M17 13l.8 2.2L20 16l-2.2.8L17 19l-.8-2.2L14 16l2.2-.8L17 13Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="brand"><span class="eyebrow">TU NAVEGACIÓN, A TU MANERA</span><h1>Espacio limpio<span>.</span></h1></div>
+    </header>
+
+    <section class="intro">
+      <div class="intro-top"><span class="section-label">TU ESPACIO</span><span class="version">V 2.0</span></div>
+      <h2>Menos ruido.<br><em>Más espacio.</em></h2>
+      <p>Oculta lo que estorba y quédate con lo que importa.</p>
+      <div class="status-wrap"><span class="status-dot" aria-hidden="true"></span><span id="status" role="status">Comprobando estado...</span></div>
+    </section>
+
+    <section class="controls" aria-label="Modos de selección">
+      <div class="controls-heading"><span class="section-label">ELIGE UN MODO</span><span class="heading-line"></span></div>
+      <button data-mode="smart" class="mode" aria-pressed="false">
+        <span class="mode-icon smart-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3ZM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+        <span class="mode-copy"><strong>Selección inteligente</strong><span>Diálogos, anuncios y navegación</span></span>
+        <span class="mode-indicator" aria-hidden="true"></span>
+      </button>
+      <button data-mode="free" class="mode" aria-pressed="false">
+        <span class="mode-icon free-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 3.5 19 13l-6 .8-2.8 5.2L5 3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="m13.5 14 3.2 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+        <span class="mode-copy"><strong>Selección libre</strong><span>Elige cualquier elemento</span></span>
+        <span class="mode-indicator" aria-hidden="true"></span>
+      </button>
+      <button data-mode="off" class="off" aria-pressed="false"><span aria-hidden="true">&#9675;</span> Desactivar selección</button>
+    </section>
+    <p id="error" role="alert"></p>
+    <footer><span class="footer-icon" aria-hidden="true">i</span> Los cambios se reinician al recargar.</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
